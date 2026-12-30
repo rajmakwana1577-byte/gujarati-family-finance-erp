@@ -233,7 +233,7 @@ export const SettingsPage: React.FC = () => {
             </label>
             {canInstallPwa ? (
               <button type="button" className="btn btn-gold" onClick={promptInstallPwa}>
-                <Smartphone size={16} /> એપ ઇન્સ્ટોલ કરો
+                <Smartphone size={16} /> 📲 એપ ઇન્સ્ટોલ કરો
               </button>
             ) : (
               <div className="text-muted" style={{ fontSize: 12 }}>

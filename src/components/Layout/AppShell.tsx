@@ -122,7 +122,7 @@ export const AppShell: React.FC<{ children: React.ReactNode }> = ({ children }) 
             )}
             {canInstallPwa && (
               <button type="button" className="btn btn-primary btn-sm" onClick={handleInstall}>
-                <Download size={14} /> એપ ઇન્સ્ટોલ કરો
+                <Download size={14} /> 📲 એપ ઇન્સ્ટોલ કરો
               </button>
             )}
             <button
