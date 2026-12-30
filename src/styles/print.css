@@ -1,0 +1,60 @@
+@page {
+  size: A4 portrait;
+  margin: 12mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-family: 'Noto Sans Gujarati', 'Inter', sans-serif !important;
+    overflow: visible !important;
+  }
+
+  .sidebar,
+  .topbar,
+  .bottom-nav,
+  .fab,
+  .mobile-sidebar-backdrop,
+  .toast-container,
+  .no-print {
+    display: none !important;
+  }
+
+  .app-main-wrap {
+    margin-left: 0 !important;
+    width: 100% !important;
+    filter: none !important;
+  }
+
+  .main-content {
+    padding: 0 !important;
+    max-width: none !important;
+  }
+
+  .card,
+  .card-surface {
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    break-inside: avoid;
+  }
+
+  .report-paper {
+    padding: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    width: 100% !important;
+  }
+
+  .report-paper table {
+    page-break-inside: auto;
+  }
+
+  .report-paper tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+}
